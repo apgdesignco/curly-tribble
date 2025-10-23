@@ -1,0 +1,4 @@
+Player1Name,Player1Score,Player1Wins,Player1Rank,Player2Name,Player2Score,Player2Wins,Player2Rank,AttackPower,AttackMax,Defense,DefenseMax,Speed,SpeedMax,Accuracy,AccuracyMax,CriticalHit,CriticalMax,Endurance,EnduranceMax
+CYBER WARRIOR,8750,42,S+,DIGITAL HUNTER,8250,38,S,87,100,92,100,78,100,95,100,68,100,84,100
+SHADOW STRIKER,9200,55,S++,NEON KNIGHT,8900,52,S+,94,100,88,100,91,100,89,100,77,100,90,100
+PLASMA PHOENIX,7800,35,A+,QUANTUM QUEEN,8100,40,S,82,100,85,100,88,100,92,100,71,100,79,100
