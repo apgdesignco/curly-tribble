@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cyber Scoreboard</title>
+    <link rel="stylesheet" href="scoreboard.css">
+</head>
+<body>
+    <div class="scoreboard-container">
+        <!-- Background effects -->
+        <div class="grid-background"></div>
+        <div class="scan-line"></div>
+
+        <!-- Header Section -->
+        <header class="scoreboard-header">
+            <div class="glitch-text" data-text="BATTLE STATS">BATTLE STATS</div>
+            <div class="upload-section">
+                <label for="excel-upload" class="cyber-button">
+                    <span class="button-text">LOAD DATA</span>
+                    <span class="button-glow"></span>
+                </label>
+                <input type="file" id="excel-upload" accept=".xlsx, .xls" style="display: none;">
+            </div>
+        </header>
+
+        <!-- Data Visualization Panels -->
+        <div class="data-panels">
+            <div class="data-panel left-panel">
+                <div class="panel-header">SYSTEM METRICS</div>
+                <div class="metrics-grid" id="left-metrics">
+                    <div class="metric-item">
+                        <span class="metric-label">POWER LEVEL</span>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 0%"></div>
+                        </div>
+                        <span class="metric-value">0</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="data-panel right-panel">
+                <div class="panel-header">ANALYTICS CORE</div>
+                <div class="metrics-grid" id="right-metrics">
+                    <div class="metric-item">
+                        <span class="metric-label">EFFICIENCY</span>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 0%"></div>
+                        </div>
+                        <span class="metric-value">0</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Main VS Section -->
+        <div class="vs-container">
+            <div class="competitor left-competitor">
+                <div class="competitor-glow"></div>
+                <div class="competitor-avatar">
+                    <div class="avatar-frame"></div>
+                    <div class="avatar-content" id="left-avatar">
+                        <span class="avatar-initial">A</span>
+                    </div>
+                </div>
+                <div class="competitor-name" id="left-name">PLAYER 1</div>
+                <div class="competitor-stats" id="left-stats">
+                    <div class="stat-item">
+                        <span class="stat-label">WINS</span>
+                        <span class="stat-value">0</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-label">SCORE</span>
+                        <span class="stat-value">0</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-label">RANK</span>
+                        <span class="stat-value">--</span>
+                    </div>
+                </div>
+                <div class="score-display" id="left-score">0</div>
+            </div>
+
+            <div class="vs-divider">
+                <div class="vs-circle">
+                    <div class="rotating-ring"></div>
+                    <div class="rotating-ring reverse"></div>
+                    <span class="vs-text">VS</span>
+                </div>
+                <div class="lightning-effect"></div>
+            </div>
+
+            <div class="competitor right-competitor">
+                <div class="competitor-glow"></div>
+                <div class="competitor-avatar">
+                    <div class="avatar-frame"></div>
+                    <div class="avatar-content" id="right-avatar">
+                        <span class="avatar-initial">B</span>
+                    </div>
+                </div>
+                <div class="competitor-name" id="right-name">PLAYER 2</div>
+                <div class="competitor-stats" id="right-stats">
+                    <div class="stat-item">
+                        <span class="stat-label">WINS</span>
+                        <span class="stat-value">0</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-label">SCORE</span>
+                        <span class="stat-value">0</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-label">RANK</span>
+                        <span class="stat-value">--</span>
+                    </div>
+                </div>
+                <div class="score-display" id="right-score">0</div>
+            </div>
+        </div>
+
+        <!-- Bottom Stats Ticker -->
+        <div class="stats-ticker">
+            <div class="ticker-content" id="ticker-content">
+                SYSTEM ONLINE // DATA STREAM ACTIVE // AWAITING INPUT...
+            </div>
+        </div>
+    </div>
+
+    <!-- External Libraries -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
+    <script src="scoreboard.js"></script>
+</body>
+</html>
